@@ -1,0 +1,16 @@
+OrderID,Product,Category,City,CustomerAge,Sales
+1,Laptop,Electronics,Karachi,28,75000
+2,Mobile,Electronics,Lahore,34,45000
+3,Shoes,Fashion,Karachi,25,3500
+4,TV,Electronics,Islamabad,41,60000
+5,Shirt,Fashion,Lahore,30,2000
+6,Watch,Fashion,Karachi,22,5000
+7,Fridge,Appliances,Islamabad,45,80000
+8,Mobile,Electronics,Karachi,29,50000
+9,AC,Appliances,Lahore,38,95000
+10,Shoes,Fashion,Islamabad,27,4000
+11,Laptop,Electronics,Lahore,33,72000
+12,Jacket,Fashion,Karachi,26,6000
+13,Microwave,Appliances,Karachi,50,20000
+14,Mobile,Electronics,Islamabad,31,48000
+15,TV,Electronics,Karachi,36,65000
