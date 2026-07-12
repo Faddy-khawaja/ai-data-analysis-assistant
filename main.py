@@ -115,7 +115,23 @@ def main():
         print(f"  {key}: {value}")
 
     # Step 2: Analyze
-    print("\nBasic Stats calculated (numeric + category counts).")
+    print("\n--- Step 2: Dataset Analysis ---")
+    stats = analyzer.basic_stats()
+
+    print("\nNumeric Summary:")
+    for col, metrics in stats["numeric_summary"].items():
+        print(f"  {col}:")
+        for metric_name, value in metrics.items():
+            if isinstance(value, float):
+                print(f"    {metric_name}: {value:.2f}")
+            else:
+                print(f"    {metric_name}: {value}")
+
+    print("\nCategory Distribution:")
+    for col, counts in stats["category_counts"].items():
+        print(f"  {col}:")
+        for category, count in counts.items():
+            print(f"    {category}: {count}")
 
     # Step 3: Answer fixed questions
     questions = [
